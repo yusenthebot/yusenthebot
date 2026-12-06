@@ -66,6 +66,8 @@ I make Chinese-language explainers about AI and robotics, connecting research pa
 <picture><img src="./assets/icons/book-16.svg" width="16" height="16" alt="" /></picture> **[小红书 / Xiaohongshu](https://www.xiaohongshu.com/user/profile/634fb268000000001901c721)** — Yusenthebot  
 <picture><img src="./assets/icons/video-16.svg" width="16" height="16" alt="" /></picture> **抖音 / Douyin** — `@yusenthebot` · ID `59586023375`
 
+**Featured explainer:** [Transformer attention with four tokens](https://yusenthebot.github.io/blog/posts/ep15-transformer/) · A worked example in Chinese, with diagrams and a video.
+
 [Browse diagrams and episodes →](https://yusenthebot.github.io/#creator)
 
 <details>
